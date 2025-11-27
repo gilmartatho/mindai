@@ -1,0 +1,5 @@
+{
+  "name": "TubeMind AI",
+  "description": "Analyze, summarize, and chat with any YouTube video using Gemini AI. Supports multilingual summarization and Q&A context.",
+  "requestFramePermissions": []
+}
